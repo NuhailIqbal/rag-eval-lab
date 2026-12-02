@@ -1,0 +1,42 @@
+[
+  {
+    "id": "SUP-01",
+    "title": "Live support hours",
+    "text": "Live support is available Monday to Friday from 09:00 to 18:00 Pakistan time."
+  },
+  {
+    "id": "SUP-02",
+    "title": "Refund window",
+    "text": "Request a refund within 14 days of purchase from the billing page."
+  },
+  {
+    "id": "SUP-03",
+    "title": "Account password reset",
+    "text": "Select Forgot Password on the sign-in page. A password reset link expires after 30 minutes."
+  },
+  {
+    "id": "SUP-04",
+    "title": "Workspace member invitation",
+    "text": "Workspace admins can invite a member from Settings, then Members, then Invite. An invitation expires in seven days."
+  },
+  {
+    "id": "SUP-05",
+    "title": "Invoice download",
+    "text": "Download invoices as PDFs from Billing History. Workspace billing admins have access to invoices."
+  },
+  {
+    "id": "SUP-06",
+    "title": "CSV export limit",
+    "text": "A single CSV export contains up to 50,000 records. Split a larger export by date range."
+  },
+  {
+    "id": "SUP-07",
+    "title": "Webhook retries",
+    "text": "Failed webhooks are retried three times over 15 minutes. A successful 2xx response stops retries."
+  },
+  {
+    "id": "SUP-08",
+    "title": "Account deletion retention",
+    "text": "Deleted account data is retained for 30 days. A workspace admin must submit the deletion request."
+  }
+]

@@ -1,0 +1,150 @@
+[
+  {
+    "id": "q01",
+    "question": "What are your live support hours in Pakistan?",
+    "evidence": [
+      "SUP-01"
+    ],
+    "answer_terms": [
+      "09:00",
+      "18:00"
+    ]
+  },
+  {
+    "id": "q02",
+    "question": "What is the refund window?",
+    "evidence": [
+      "SUP-02"
+    ],
+    "answer_terms": [
+      "14 days"
+    ]
+  },
+  {
+    "id": "q03",
+    "question": "When does a password reset link expire?",
+    "evidence": [
+      "SUP-03"
+    ],
+    "answer_terms": [
+      "30 minutes"
+    ]
+  },
+  {
+    "id": "q04",
+    "question": "How can a workspace admin invite a member?",
+    "evidence": [
+      "SUP-04"
+    ],
+    "answer_terms": [
+      "settings",
+      "members",
+      "invite"
+    ]
+  },
+  {
+    "id": "q05",
+    "question": "Where can I download the invoice PDF?",
+    "evidence": [
+      "SUP-05"
+    ],
+    "answer_terms": [
+      "billing history"
+    ]
+  },
+  {
+    "id": "q06",
+    "question": "What is the CSV export record limit?",
+    "evidence": [
+      "SUP-06"
+    ],
+    "answer_terms": [
+      "50,000"
+    ]
+  },
+  {
+    "id": "q07",
+    "question": "How many webhook retries happen and over how long?",
+    "evidence": [
+      "SUP-07"
+    ],
+    "answer_terms": [
+      "three times",
+      "15 minutes"
+    ]
+  },
+  {
+    "id": "q08",
+    "question": "How long is account deletion data retained?",
+    "evidence": [
+      "SUP-08"
+    ],
+    "answer_terms": [
+      "30 days"
+    ]
+  },
+  {
+    "id": "q09",
+    "question": "Which days are live support agents available?",
+    "evidence": [
+      "SUP-01"
+    ],
+    "answer_terms": [
+      "Monday to Friday"
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "How long does a workspace invitation last?",
+    "evidence": [
+      "SUP-04"
+    ],
+    "answer_terms": [
+      "seven days"
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "Which webhook status stops retries?",
+    "evidence": [
+      "SUP-07"
+    ],
+    "answer_terms": [
+      "2xx"
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "How do I export more records than the CSV limit?",
+    "evidence": [
+      "SUP-06"
+    ],
+    "answer_terms": [
+      "date range"
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "What is the price of an annual enterprise subscription?",
+    "evidence": [],
+    "answer_terms": []
+  },
+  {
+    "id": "q14",
+    "question": "Is SAML single sign-on available?",
+    "evidence": [],
+    "answer_terms": []
+  },
+  {
+    "id": "q15",
+    "question": "Where is the EU data center located?",
+    "evidence": [],
+    "answer_terms": []
+  },
+  {
+    "id": "q16",
+    "question": "Can I pay with a local bank transfer?",
+    "evidence": [],
+    "answer_terms": []
+  }
+]
